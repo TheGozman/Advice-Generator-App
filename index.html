@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Advice Generator App</title>
+    <link rel="icon" type="image/x-icon" href="Images/favicon-32x32.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="advice__number">ADVICE</div>
+        <p>Ain't an advice every now and then what we need to keep things in perspective? Well, click the dice to get an
+            advice!</p>
+        <picture>
+            <source srcset="Images/pattern-divider-desktop.svg" media="(min-width: 1000px)">
+            <img src="Images/pattern-divider-mobile.svg" alt="Pattern Divider" class="divider">
+        </picture>
+        <div class="dice__container">
+            <img src="Images/icon-dice.svg" alt="Dice" class="dice">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
